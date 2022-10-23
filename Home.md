@@ -9,3 +9,4 @@ Welcome to the SWE573 wiki!
 - [03. Draft Requirements](https://github.com/akyagmur/SWE573/wiki/03.-Draft-Requirements)
 - [04. Requirements Elicitation](https://github.com/akyagmur/SWE573/wiki/04.-Requirements-Elicitationa)
 - [05. Use Case Scenario](https://github.com/akyagmur/SWE573/wiki/05.-Use-Case-Scenario)
+- [06. Project Mockups](https://github.com/akyagmur/SWE573/wiki/06.-Project-Nockups)
